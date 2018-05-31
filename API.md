@@ -1,5 +1,4 @@
-* [背包模块]()
-  * [展示碎片](/XDiFantasy/iFantasy/wiki/展示碎片)
+* [背包模块](/XDiFantasy/iFantasy/wiki/背包模块)
 * [比赛模块]()
 * [活动模块]()
 * [球队模块]()
