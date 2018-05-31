@@ -15,6 +15,7 @@
 | result | 空，字典，列表 |
 ## 返回数据：
 | 出现情况 | Error | State | Result |
+| :-: | :-: | :-: | :-: |
 | 没有碎片 | You have no pieces | -301 | null |
 | 正常显示 | Piece list | 301 | 碎片信息列表 |
 
