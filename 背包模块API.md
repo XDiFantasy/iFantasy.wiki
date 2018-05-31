@@ -7,17 +7,13 @@
 | 参数名 | 参数类型 | 是否必填 | 实例值 | 描述 |
 | :-: | :-: | :-: | :-: | :-: |
 | user_id | int | 是 | 22 | 数据库中表user的id |
-
-##返回数据json字段:
-
+## 返回数据json字段:
 | 字段 | 类型 |
 | :-: | :-: |
 | error | str |
 | state | int |
 | result | 空，字典，列表 |
-
-##返回数据：
-
+## 返回数据：
 | 出现情况 | Error | State | Result |
 | 没有碎片 | You have no pieces | -301 | null |
 | 正常显示 | Piece list | 301 | 碎片信息列表 |
