@@ -1,3 +1,4 @@
+* [安装](/XDiFantasy/iFantasy/wiki/安装)
 * [背包模块](/XDiFantasy/iFantasy/wiki/背包模块)
 * [比赛模块](/XDiFantasy/iFantasy/wiki/比赛模块)
 * [活动模块](/XDiFantasy/iFantasy/wiki/活动模块)
