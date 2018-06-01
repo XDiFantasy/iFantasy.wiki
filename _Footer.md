@@ -1,0 +1,8 @@
+[获取一次招募的信息](/XDiFantasy/iFantasy/wiki/获取一次招募的信息)
+[招募1次](/XDiFantasy/iFantasy/wiki/招募1次)
+[招募5次](/XDiFantasy/iFantasy/wiki/招募5次)
+[获取球员列表](/XDiFantasy/iFantasy/wiki/获取球员列表)
+[定向招募](/XDiFantasy/iFantasy/wiki/定向招募)
+[购买主题](/XDiFantasy/iFantasy/wiki/购买主题)
+[续约球员](/XDiFantasy/iFantasy/wiki/续约球员)
+[赠送新用户球员](/XDiFantasy/iFantasy/wiki/赠送新用户球员)
